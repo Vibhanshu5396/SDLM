@@ -1,0 +1,32 @@
+# Build output
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.out
+
+# STM32CubeIDE local/IDE files
+.settings/
+.metadata/
+*.launch.bak
+RemoteSystemsTempFiles/
+
+# Other IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
